@@ -9,7 +9,7 @@ const contributionPath = path.join(root, "data", "community_contributions.json")
 const packageJson = JSON.parse(await fs.readFile(path.join(__dirname, "package.json"), "utf8"));
 const appVersion = process.env.APP_VERSION || packageJson.version || "0.0.0";
 const port = Number(process.env.PORT || 8787);
-const host = process.env.HOST || "0.0.0.0";
+const host = process.env.HOST || "127.0.0.1";
 const apiKey = process.env.ZHIPU_API_KEY;
 const model = process.env.ZHIPU_MODEL || "glm-4.7";
 

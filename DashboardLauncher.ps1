@@ -78,8 +78,6 @@ $SavedApiKey = Get-SavedApiKey
 $SavedModel = Get-SavedModel
 
 function Get-NodePath {
-    $bundled = "C:\Users\Reeshiram\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe"
-    if (Test-Path $bundled) { return $bundled }
     $cmd = Get-Command node -ErrorAction SilentlyContinue
     if ($cmd) { return $cmd.Source }
     return $null

@@ -1,4 +1,5 @@
-import { chromium } from "file:///C:/Users/Reeshiram/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/.pnpm/playwright-core@1.59.1/node_modules/playwright-core/index.mjs";
+// Requires Playwright: npm install --no-save playwright
+import { chromium } from "playwright";
 
 const browser = await chromium.launch({
   headless: true,
